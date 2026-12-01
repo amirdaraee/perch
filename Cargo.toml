@@ -14,10 +14,10 @@ thiserror = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 chrono = { version = "0.4", features = ["serde"] }
-rusqlite = { version = "0.41", features = ["bundled"] }
+rusqlite = { version = "0.43", features = ["bundled"] }
 clap = { version = "4", features = ["derive"] }
 tempfile = "3"
 libc = "0.2"
-notify = "8"
-uniffi = { version = "0.32", features = ["cli"] }
+notify = "9"
+uniffi = { version = "0.33", features = ["cli"] }
 toml_edit = { version = "0.25", features = ["serde"] }
